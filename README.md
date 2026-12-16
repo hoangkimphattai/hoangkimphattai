@@ -14,6 +14,14 @@
 
 ---
 
+### Tech Stack & Focus Areas
+
+- **Languages:** Python, MATLAB, SQL, C/C++, TypeScript / PowerShell
+- **Data & AI:** DuckDB, PyTorch, LangGraph, Prompt & Agent Engineering
+- **Engineering & Systems:** Git, Docker, Linux / WSL2, Numerical Simulation & Signal Processing
+
+---
+
 ### Featured Projects
 
 | Repository | Focus | Highlights |
