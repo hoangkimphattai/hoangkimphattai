@@ -4,6 +4,14 @@
   Electronics &amp; Telecommunications Engineering Student · HCMUS (VNU-HCM) · AI &amp; Data Engineering
 </p>
 
+<p align="center">
+  <a href="https://github.com/hoangkimphattai?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-hoangkimphattai-181717?style=flat-square&logo=github" alt="GitHub" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-AI_Agents_%26_Data-0A66C2?style=flat-square" alt="Focus" />
+  <img src="https://img.shields.io/badge/HCMUS-24DTV__DKD1-0052CC?style=flat-square" alt="HCMUS" />
+</p>
+
 ---
 
 ### About Me
