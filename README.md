@@ -1,16 +1,23 @@
-## Hi there 👋
+<h1 align="center">Hi there, I'm Hoàng Kim Phát Tài (HKPT) 👋</h1>
 
-<!--
-**hoangkimphattai/hoangkimphattai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Electronics &amp; Telecommunications Engineering Student · HCMUS (VNU-HCM) · AI &amp; Data Engineering
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+
+- Studying **Electronics & Telecommunications (24DTV_DKD1)** at **University of Science, VNU-HCM (HCMUS)**.
+- Building practical **Data & AI Agents**, numerical computing tools, and developer automation workflows.
+- Exploring applied LLMs, structured analytical engines (**DuckDB**), and numerical simulation (**MATLAB**).
+
+---
+
+### Featured Projects
+
+| Repository | Focus | Highlights |
+| :--- | :--- | :--- |
+| [zaic-2026-datamate](https://github.com/hoangkimphattai/zaic-2026-datamate) | Data Agent / AI | Hybrid **DuckDB + Qwen2.5-Coder** Data Agent for Zalo AI Challenge 2026 (Public PA `0.84900`, `3000/3000` Train, `710/710` Holdout) |
+| [DoAn-TH-PhuongPhapTinh-MATLAB](https://github.com/hoangkimphattai/DoAn-TH-PhuongPhapTinh-MATLAB) | Numerical Methods | **MATLAB App Designer** interactive application for Applied Numerical Methods coursework |
+| [humanizer-vi](https://github.com/hoangkimphattai/humanizer-vi) | NLP / Writing Tooling | Vietnamese & English prose humanizer skill with 32 style and domain rules |
